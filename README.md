@@ -1,5 +1,3 @@
-```alt: GitHub/ManasDasri```
-
 ```text
 > hi, i am aeivrix
 
